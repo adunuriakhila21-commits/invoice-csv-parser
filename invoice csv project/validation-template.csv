@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Valid rows should be processed and saved,Valid rows saved in output.csv,Pass,output.csv
+T02,Empty input,No records should be processed,Empty file processed successfully; no records found and no errors,Pass,empty-data.csv
+T03,Invalid data,Invalid rows should be logged,INV002 and INV003 recorded in error_log.txt,Pass,test-data.csv and error_log.txt
